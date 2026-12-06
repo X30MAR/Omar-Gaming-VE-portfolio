@@ -1,1 +1,0 @@
-# Omar-Gaming-VE-portfolio
